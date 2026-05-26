@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les bases du web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav id="main-nav">
+            <img src="img/profil.png" alt="Avatar" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+            <ul>
+                <li><a href="#">À propos</a></li>
+                <li class="active"><a href="#">Bases du Web</a></li>
+                <li><a href="#">Plan d'apprentissage</a></li>
+                <li><a href="#">Projets</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Les bases du web par Maxence <!-- Modifiez votre prénom --></h1>
+        <p class="subtitle">Une page pour concentrer les informations clés du Web et du développement !</p>
+    </header>
+
+    <section id="course">
+        <h2>Cours suivi</h2>
+        <a href="https://openclassrooms.com/fr/courses/1946386-comprendre-le-web" target="_blank">
+            <img src="img/cours.png" alt="Cours Comprendre le web" />
+        </a>
+    </section>
+
+    <section id="concepts">
+        <h2>Concepts clés</h2>
+        <div class="flex">
+            <article class="card">
+                <h3>Partie 1 - Découvrez le web et ses origines</h3>
+                <div class="dropdown">
+                    <h4>Web</h4>
+                    <p>Pour s'imager le web, nous pouvons nous imaginer une grosse toile d'araignée.<br>
+                       Le web est un ensemble de doonées reliées par des liens hypertextes, sur internet. </p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Internet</h4>
+                    <p>Internet héberge en quelque sorte le web.<br>
+                        Internet est un réseau informatique mondial reliant plusieurs machines entre elles.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Cloud</h4>
+                    <p>Cloud pour "nuage" en français.<br>
+                       Le cloud conserve les données et services contenu sur un ordinateur en local, ou fournis via une interface web comme par exemple Gmail, Dropbox, Discord.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>W3C</h4>
+                    <p>Créé en 1994 : W3C pour World Wide Web Consortium, est un organisme créé pour faire évoluer les technologies du web (ex : HTML, CSS, PNG, etc...)</p> <!-- Renseignez la définition -->
+                </div>
+            </article>
+            <article class="card">
+                <h3>Partie 2 - Distinguez les langages du Web</h3>
+                <div class="dropdown">
+                    <h4>Langages client</h4>
+                    <p>Les langages clients servent à fournir des informations de base pour la construction d'un site web.<br>
+                       On appelle cela aussi les langages frontend, car c'est la première chose que la machine du client affichera en arrivant sur un site web.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Navigateurs</h4>
+                    <p>Un navigateur sert à accéder aux sites web en traduisant les langages HTML, CSS et JS.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Langages serveur</h4>
+                    <p>Les langages serveur servent à décrire comment le site web doit se comporter.<br>
+                        Exemple de langage serveur : PHP, Python, C#, Java.<br>
+                        On appelle cela aussi le langage backend.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Frameworks</h4>
+                    <p>Les frameworks sont des bibliothéques élaborées qui permettent de structuré la totalité de son coe.<br>
+                        Il existe des frameworks pourle langage frontend comme par exemple : Angular pour JavaScript.<br>
+                        Mais il existe aussi des frameworks pour le langage backend comme par exemple : Symfony pour PHP.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Bases de données</h4>
+                    <p>Une base de données est un logiciel dédié au stockage de données d'un site web, comme par exemple : les noms d'utilisateurs, les informations des comptes des utilisateurs.<br>
+                        pour communiqué avec une base de donnée on utilise le langage SQL.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Site responsive</h4>
+                    <p>Un site web responsive est un site qui s'adapte automatiquement à toute les résolutions d'écran, que ce soit smartphone, tablette, différente résolutions d'écran d'ordinateur.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Application mobile</h4>
+                    <p>Application mobile aussi appellé application native.<br>
+                        Développé uniquement pour un smartphone ou une tablette.<br>
+                        Une application mobile utilise son propre langage de développement spécifique à Android et IOS comme : Kotlin, Java ou Swift.</p> <!-- Renseignez la définition -->
+                </div>
+            </article>
+            <article class="card">
+                <h3>Partie 3 - Découvrez le fonctionnement du réseau</h3>
+                <div class="dropdown">
+                    <h4>Serveurs</h4>
+                    <p>Les serveurs sont des machines qui possèdes les sites web et qui les distribuent aux clients.<br>
+                        Les serveurs sont regroupés dans des datacenter.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Adresse IP</h4>
+                    <p>Une adresse IP est une suite de nombre et est l'empreinte digital de chaque appareil connecté à internet (ordinateur, smartphone, serveurs, etc...).<br>
+                        Chaque appareil connécté à internet a sa propre adresse IP.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Nom d’hôte et DNS</h4>
+                    <p>Les noms d'hôte servent à reconnaitre plus facilement une adresse IP.<br>
+                        Le DNS pour "Domain Name Systeme" est un service d'annuaire faisant le lien entre nom d'hôte et adresse IP. Il traduit le nom d'hôte en adresse IP.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Protocoles</h4>
+                    <p>Les protocoles sont des langages de communication pour que les machines se parlent entre elles.<br>
+                        Il existe deux types de protocole : <br>
+                        - Protocoles bas niveau : TCP (transmission Control Protocol) et UDP (User Datagram Protocol). On les retrouve dans toutes les communications.<br>
+                        - Protocoles haut niveau : généralement basés sur TCP ou UDP, ils forment une surcouche qui englobe TCP. On peut y retrouver HTTP qui permet d'échanger des pages web entre le client et le serveur, ou bien FTP qui permet d'échanger des fichiers, pour n'en citer que deux.</p><!-- Renseignez la définition -->
+                </div>
+            </article>
+            <article class="card">
+                <h3>Partie 4 - Identifiez les métiers du web</h3>
+                <div class="dropdown">
+                    <h4>Développeurs</h4>
+                    <p>Le développeur conçoit, teste, documente et maintient des applications, des sites internet ou des logiciels.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Product Managers et chefs de projets</h4>
+                    <p>Le Product Manager assure que le produit évolue dans la bonne direction, en anticipant les besoins futurs et en définissant une stratégie à long terme.<br>
+                       Le chef de projet quant à lui intervient sur toutes les phases du projet. Il veille à ce que chaque étape repecte les exigences et le besoin du client établi dans le cahier des charges, les délais impartis et le budget alloué. </p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Designers</h4>
+                    <p>Le designer travaille à ce que l'internaute s'oriente aisément et trouve ce qu'il est venu chercher de manière éfficace. Il fait en sorte que l'utilisation d'un site ou d'une application soit la plus simple possible et que la navigation soit fluide et intuitive.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Testeurs</h4>
+                    <p>Les testeurs font partie de la Quality Assurance (QA).<br>
+                        ils sont chargés de concevoir, d'exécuter et d'automatiser les tests pour garantir la qualités des logiciels ou des produits. Ils identifient les bugs et les problèmes de perfomance afin de les résoudre avant la mise en production.</p> <!-- Renseignez la définition -->
+                </div>
+                <div class="dropdown">
+                    <h4>Techniciens informatique</h4>
+                    <p>Le technicien informatique a un rôle polyvalent. Il s'occupe de la gestion du parc-informatique, du support technique et de l'accés aux services réseaux des entreprises.</p> <!-- Renseignez la définition -->
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="languages">
+        <h2>Langages de développement web</h2>
+        <div class="slider">
+            <div class="slider-content">
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/html.png" alt="HTML" />
+                        <h3>HTML</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Front-End</p>
+                        <p>Squelette du site Web. Il définit la structure de  base du contenu, comme les titres, les paragraphes, les images, etc.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/css.png" alt="CSS" />
+                        <h3>CSS</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Front-End</p>
+                        <p>Langage informatique utilisé pour décrire la présentation visuelle des documents HTML.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/js.png" alt="JavaScript" />
+                        <h3>JavaScript</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Front-End</p>
+                        <p>Langage permettant de concevoir des sites web interactifs et dynamiques en ajoutant par exemple des formulaires, en afficahnt des animations, etc...</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/js.png" alt="JavaScript" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>JavaScript</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Back-End</p>
+                        <p>Même propriétés que JavaScript Front-End mais coté serveur avec notamment l'utilisation du frameworks NodeJS.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/php.png" alt="PHP" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>PHP</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Back-End</p>
+                        <p>Langage uniquement lisible par le serveur pour créer des sites web dynamiques et interagir avec des bases de données.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/java.png" alt="Java" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>Java</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Back-End</p>
+                        <p>Langage multi-fonction fiable qui permet de coder des applications mobiles, des logiciels, ou bien encore des technologies côté serveur.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/python.png" alt="Python" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>Python</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Back-End</p>
+                        <p>Langage orienté objet facile à interpréter et idéal pour le prototypage</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/c.png" alt="C#" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>C#</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Back-End</p>
+                        <p>Langage orienté objet utilisé pour développer des applications web ou bien de bureau, des services web, ou bien encore des widgets.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="language-title">
+                        <img src="img/sql.png" alt="SQL" /> <!-- Renseignez entre les guillements de src=“” le lien de l’image -->
+                        <h3>SQL</h3>
+                    </div>
+                    <div class="language-content">
+                        <p>Bases de données</p>
+                        <p>Langage qui permet d'interagir avec des systèmes de gestion de bases de données relationnelles, ce qui permet d'ajouter, de supprimer, ou de mettre à jour facilement des bases de données.</p> <!-- Renseignez la définition -->
+                    </div>
+                </article>
+            </div>
+        </div>
+        <div class="slider-arrows">
+            <img src="img/left.png" alt="Gauche" id="left" />
+            <img src="img/right.png" alt="Droite" id="right" />
+        </div>
+    </section>
+
+    <section id="tools">
+        <h2>Boîte à outils du développeur</h2>
+        <ul class="card">
+            <li><strong>IDE comme VS Code</strong> : les IDE pour Integrated Development Environment sont des boîtes à outils, permettant d'écrire du code plus simplement grâce à la complétion automatique du code et à la visualisation du code avec une coloration. <!-- Renseignez la définition --></li>
+            <li><strong>Github</strong> : dépôt distant qui sert pour la communication et la collaboration entre plusieurs développeur qui permet de partager son code avec d'autres utilisateurs.   <!-- Renseignez la définition --></li>
+            <li><strong>Librairies / bibliothèques</strong> : morceaux de codes écrits par d'autre développeurs et qui sont réutilisable pour gagner du temps.<!-- Renseignez la définition --></li>
+            <li><strong>Frameworks</strong> : boîtes à outils permettant d'avoir des dossiers et des fichiers bien structurés avec des modèles standardisés afin de faciliter et accélérer le développement.<br> Comme par exemple :<br>
+                - Symfony pour PHP (backend)<br>
+                - React pour JavaScript (frontend)<br>
+                - Django pour Python (backend) <!-- Renseignez la définition --></li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
